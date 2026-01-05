@@ -1,0 +1,48 @@
+:root {
+  /* Brand Colors from Screenshot */
+  --color-primary: #0070C0;
+  /* Vibrant Blue from circle */
+  --color-secondary: #2C3E50;
+  /* Darker Blue/Grey */
+
+  /* Accents */
+  --color-accent-blue: #0070C0;
+  --color-accent-orange: #E36C09;
+  /* Deep Orange from pattern */
+  --color-accent-yellow: #FFC000;
+  --color-accent-teal: #4BACC6;
+  --color-accent-red: #C0504D;
+
+  /* Neutrals */
+  --color-bg-light: #F5F7FA;
+  --color-bg-white: #FFFFFF;
+  --color-text-dark: #2C3E50;
+  --color-text-body: #4A5568;
+  --color-text-light: #FFFFFF;
+
+  /* Typography */
+  --font-family-sans: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
+
+body {
+  background-color: var(--color-bg-white);
+  color: var(--color-text-body);
+  font-family: var(--font-family-sans);
+}
